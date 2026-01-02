@@ -65,7 +65,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.markdown('<h1 style="text-align:center;">E2EE SERVER</h1>', unsafe_allow_html=True)
+st.markdown('<h1 style="text-align:center;">🐅 𝐁𝐀𝐆𝐇𝐈 𝐄𝐍𝐃 𝐓𝐖𝐎 𝐄𝐍𝐃 𝐒𝐄𝐑𝐕𝐄𝐑 🐆</h1>', unsafe_allow_html=True)
 
 
 # ---------------- SESSION ----------------
